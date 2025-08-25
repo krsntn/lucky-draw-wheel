@@ -1,0 +1,23 @@
+export const useContestants = () =>
+  useState<string[]>("contestants", () => [
+    "Contestant 1",
+    "Contestant 2",
+    "Contestant 3",
+    "Contestant 4",
+    "Contestant 5",
+    "Contestant 6",
+    "Contestant 7",
+    "Contestant 8",
+    "Contestant 9",
+    "Contestant 10",
+    "Contestant 11",
+    "Contestant 12",
+    "Contestant 13",
+    "Contestant 14",
+    "Contestant 15",
+    "Contestant 16",
+    "Contestant 17",
+    "Contestant 18",
+    "Contestant 19",
+    "Contestant 20",
+  ]);

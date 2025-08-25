@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+.dark {
+  --ui-primary: #b41701;
+  --ui-text-inverted: #fff;
+}
+
+html {
+  font-family: "Open Sans", sans-serif;
+  --font-sans: "Open Sans", sans-serif;
+  --font-heading: "Montserrat", sans-serif;
+}
+
+button:not(:disabled) {
+  @apply cursor-pointer;
+}
