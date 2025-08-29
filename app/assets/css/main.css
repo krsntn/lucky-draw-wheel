@@ -4,6 +4,10 @@
 
 @custom-variant dark (&:is(.dark *));
 
+.light {
+  --ui-primary: #b41701;
+}
+
 .dark {
   --ui-primary: #b41701;
   --ui-text-inverted: #fff;

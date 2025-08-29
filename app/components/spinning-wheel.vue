@@ -9,6 +9,10 @@ const fullScreenLabel = ref("Full Screen Mode");
 const contestants = useContestants();
 const segments = computed(() => contestants.value);
 
+const isDark = computed(() =>
+  document.documentElement.classList.contains("dark"),
+);
+
 const colors = [
   "#D50E25", // red
   "#3369E8", // blue
@@ -38,7 +42,7 @@ function drawWheel() {
   // Draw white padding circle (background behind wheel)
   ctx.beginPath();
   ctx.arc(radius, radius, radius, 0, 2 * Math.PI);
-  ctx.fillStyle = "#fff";
+  ctx.fillStyle = isDark.value ? "#fff" : "oklch(37.2% 0.044 257.287)";
   ctx.fill();
 
   segments.value.forEach((segment, i) => {
@@ -89,7 +93,7 @@ function drawWheel() {
   ctx.lineTo(canvas.width, wheelHeight / 2 + wheelHeight / 36); // Bottom corner
   ctx.closePath();
 
-  ctx.fillStyle = "#fff";
+  ctx.fillStyle = isDark.value ? "#fff" : "oklch(44.4% 0.177 26.899";
   ctx.fill();
 
   ctx.restore();
